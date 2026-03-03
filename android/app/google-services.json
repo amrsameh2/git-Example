@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "340101494644",
+    "project_id": "flash-note-83c3e",
+    "storage_bucket": "flash-note-83c3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340101494644:android:5fe609f4db43ff803a1e21",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf69uLld2NW3eKJDQl6aQgsxbrCaq4iFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
